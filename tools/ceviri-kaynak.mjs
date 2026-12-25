@@ -11,7 +11,7 @@
 //
 // Bu araç şunu GÖREMEZ: parçaların çeviri açısından iyi bölünüp bölünmediği (konuşma sınırı bir ölçüttür, anlam değil) ·
 // ajanların bağlamı gerçekten kullanıp kullanmadığı · lib/baglam.mjs'nin başındaki sınırlar · aynı anahtar birden çok varlıkta
-// geçiyorsa hangi bağlam grubuna konduğu (az sayıda anahtar; 2. oturumun ölçümüne göre yalnız bağlam grubunu etkiler, kimlik ve
+// geçiyorsa hangi bağlam grubuna konduğu (az sayıda anahtar; ölçüme göre yalnız bağlam grubunu etkiler, kimlik ve
 // `indeks.json` eşlemesini etkilemez; kimlik tam-bir-kez sayımı `kimlikSorunlari`da, seçim kuralının kendisi testsiz).
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';

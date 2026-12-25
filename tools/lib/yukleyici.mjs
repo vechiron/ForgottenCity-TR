@@ -1,7 +1,7 @@
 // Yükleyicinin çekirdeği: oyunu bulur, yama dosyasını kurar ve kaldırır. Yalnız `Content/Paks/` altındaki TEK dosyaya
 // (`pakchunk0-WindowsNoEditor_P.pak`) yazar; orijinal paklara, kayıt dosyalarına ve oyunun ayarlarına dokunmaz; ağa çıkmaz.
 // Pak üretimi buraya bağlı değil: çağıran iki işlev verir (`kaynakUret`, `pakUret`), böylece çekirdek sahte oyun klasörüyle
-// sınanır (`node tools/yukleyici.mjs --sina`).
+// sınanır.
 //
 // Bu çekirdek şunu GÖREMEZ: Steam'in "dosyaları doğrula" ya da güncellemesinin `_P.pak`ı silip silmediğini · pakın motorda
 // yüklendiğini (oyunda ayrıca bakılır) · Steam dışı mağazaların klasör düzenini (yalnız beklenen `ModernStoryteller01/Content/Paks`
