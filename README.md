@@ -32,6 +32,14 @@ The Forgotten City için Türkçe çeviri ve yerelleştirme. Menüler, konuşmal
 
 Seslendirme oyunun özgün İngilizce seslendirmesidir.
 
+## Oyunda nasıl görünüyor?
+
+<p align="center">
+  <img src="gorseller/konusma.jpg" width="90%" alt="Equitia'nın sözleri: Yeni bir yüz! Ave, Vesta seni kollasın. Ben Equitia. Bu ziyaretin şerefini neye borçluyum? Seçenekler: Senin hikâyen ne? Buradan bir çıkış yolu biliyor musun? Altın Kural hakkında ne düşünüyorsun? Ben artık gideyim.">
+</p>
+
+<sub>Oyunun Steam sayfasındaki ekran görüntüsüne yamadaki çeviri yerleştirilerek hazırlandı; oyundaki yazı tipi biraz farklıdır.</sub>
+
 ## Gereksinimler
 
 - The Forgotten City'nin Steam sürümü, Windows 10 ya da 11 (64 bit). Yama oyunun 9300715 yapı numaralı sürümü için hazırlandı. Başka mağazaların sürümleri denenmedi.
